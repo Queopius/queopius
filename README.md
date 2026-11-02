@@ -10,7 +10,7 @@
 ![issues](https://img.shields.io/github/issues/queopius/queopius.svg)
 
 
-I am a developer with more than 8 years of experience, specialized in web application development using the Laravel PHP framework.  
+I am a developer with more than 10 years of experience, specialized in web application development using the Laravel PHP framework.  
 
 Throughout my career, I've taken on roles as a Tech Lead for more than 6 years, where I've led software development teams and guided projects through all stages of the software development lifecycle.
 
