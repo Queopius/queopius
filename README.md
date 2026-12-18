@@ -6,7 +6,7 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Queopius-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/queopius/)](https://www.linkedin.com/in/queopius/)
 ![status](https://img.shields.io/badge/status-up-brightgreen) 
 [![GitHub followers](https://img.shields.io/github/followers/queopius?label=Follow&style=social)](https://github.com/queopius/?tab=follow)
-[![Gmail Badge](https://img.shields.io/badge/-dev.queopius@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:dev.queopius@gmail.com)](mailto:dev.queopius@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/-queopius@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:queopius@gmail.com)](mailto:queopius@gmail.com)
 ![issues](https://img.shields.io/github/issues/queopius/queopius.svg)
 
 
@@ -107,3 +107,5 @@ Like My Work?
 [issues page]: https://github.com/Queopius/queopius/issues "Queopius/issues"
 [linkedin]: https://www.linkedin.com/in/queopius "Queopius A.S. LinkedIn"
 [dev]: https://dev.to/queopius "Dev"
+[cw cli]: https://cwcli.dev "CW CLI"
+[fantomid]: https://fantomid.com "Fantomid LLC"
